@@ -1,0 +1,6 @@
+del gitignore.txt
+echo .env > .gitignore
+echo __pycache__/ >> .gitignore
+echo *.pyc >> .gitignore
+echo venv/ >> .gitignore
+echo .env.local >> .gitignore
